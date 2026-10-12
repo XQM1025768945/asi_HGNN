@@ -1,0 +1,16 @@
+data:
+  name: dvs_gesture
+  num_classes: 11
+encoding:
+  type: ttfs
+  T: 16
+model:
+  N: 1156
+  M: 128
+  dim: 64
+  T: 16
+train:
+  batch_size: 16
+  epochs: 80
+  lr: 0.0005
+  gradient_checkpoint: true
