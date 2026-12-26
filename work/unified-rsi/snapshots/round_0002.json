@@ -1,0 +1,11 @@
+{
+  "round": 2,
+  "program": [
+    "arg0",
+    "arg1",
+    "mul"
+  ],
+  "state_hash": "d0c2fae0a3b7",
+  "gate_score": 1.0,
+  "holdout_score": 1.0
+}
